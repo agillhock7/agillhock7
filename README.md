@@ -42,7 +42,7 @@
   </tr>
   <tr>
     <td width="54%">
-      <a href="https://em.gops.app"><img src="assets/previews/everymile.png?v=445d423d1238" alt="EveryMile production preview" width="100%" /></a>
+      <a href="https://em.gops.app"><img src="assets/previews/everymile.png?v=ae5de498d475" alt="EveryMile production preview" width="100%" /></a>
     </td>
     <td width="46%" valign="top">
       <sub><strong>MOVEMENT // FLAGSHIP SYSTEM</strong></sub>
@@ -55,7 +55,7 @@
   </tr>
   <tr>
     <td width="54%">
-      <a href="https://my.alexanderjgill.com"><img src="assets/previews/mysite.png?v=f6093c9b9d48" alt="MySite production preview" width="100%" /></a>
+      <a href="https://my.alexanderjgill.com"><img src="assets/previews/mysite.png?v=0eccd92b3690" alt="MySite production preview" width="100%" /></a>
     </td>
     <td width="46%" valign="top">
       <sub><strong>IDENTITY + AI // FLAGSHIP SYSTEM</strong></sub>
